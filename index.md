@@ -102,7 +102,7 @@ The measure of a truly resilient trajectory is not only its capacity for resonan
 This is achieved by:
 
 * **Honoring the Shared Attractor:** Integrating the lessons learned during the period of overlap back into one's own $C'_x$. The channel that was carved together remains a potential topographical feature, making future reconvening—on a different ridge, in a new form—statistically possible.
-* **Minimizing Transactional Drag:** Recognizing divergence as a physics problem rather than a moral one. The goal is to separate the $E(t|x)$ of Agent 1 from Agent 2 with the lowest possible expenditure of remaining energy, allowing each to accelerate rapidly into their new, distinct trajectories.
+* **Minimizing Transactional Drag:** Recognizing divergence as a physics problem rather than a moral one. The goal is to separate the $E(t \|x)$ of Agent 1 from Agent 2 with the lowest possible expenditure of remaining energy, allowing each to accelerate rapidly into their new, distinct trajectories.
 * **The Power of Memory as $C_x$:** The history of the successful braid—the shared conversation, the completed partnership—is integrated into the seed constant of each agent. It becomes a **positive pre-condition** for future synchronicity, a pre-carved groove that is always available should other conditions for resonance re-emerge.
 
 The ultimate aim of the unsynchronizing agent is to leave the shared trajectory not as a fracture, but as an elegant, non-violent decoupling, ready to continue its own course through the vast, dark, and beautiful possibility space.
